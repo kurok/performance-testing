@@ -21,6 +21,7 @@ Tools
 * [__jmeter__](http://jmeter.apache.org/) – Apache  JMeter™, pure application designed to load test performance both on static and dynamic resources, written in `Java`
 * [__mgun__](https://github.com/byorty/mgun) – A modern tool for load testing HTTP servers, written in Go (`golang`)
 * [__pounce__](https://github.com/X4/pounce) – evented, but results fluctuate, it's sometimes faster than `htstress`, written in `C`
+* [__pywrkr__](https://github.com/kurok/pywrkr) – `ab`/`wrk`-inspired HTTP benchmarking CLI with latency percentiles, virtual users, rate limiting, traffic profiles, HAR import, and SLO/threshold checks for CI, written in `Python`
 * [__siege__](http://www.joedog.org/siege-home/) – slow and single threaded, written in `C`
 * [__slow_cooker__](https://github.com/BuoyantIO/slow_cooker) – A load tester focused on lifecycle issues and long-running tests, service with a predictable load and concurrency level for a long period of time, written in Go (`golang`)
 * [__sniper__](https://github.com/lubia/sniper) – powerful & high-performance http load tester, written in Go (`golang`)
